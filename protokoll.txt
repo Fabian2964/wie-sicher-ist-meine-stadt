@@ -1,0 +1,464 @@
+curl: (28) Connection timed out after 20001 milliseconds
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002008 s2020-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002153 s2019-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001957 s2017-kreis.html
+curlcurl: (28) Connection timed out after 10001 milliseconds
+: (28) Connection timed out after 10002 milliseconds
+000 0 10.002125 s2021-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002351 s2016-kreis.html
+000 0 10.001499 s2023-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002031 s2022-kreis.html
+000 0 10.002079 s2024-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001153 s2019-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000936 s2020-kreis.html
+cucurl: (28) Connection timed out after 10000 milliseconds
+rl: (curl: (28) Connection timed out after 10001 milliseconds
+28) Connection timed out after 10000 000 0 10.000782 s2016-kreis.html
+milli000 0 10.001026 s2022-kreis.html
+seconds
+000 0 10.000599 s2023-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+c000 0 10.001160 s2017-kreis.html
+url: (28) Connection timed out after 10000 milliseconds
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000754 s2024-kreis.html
+000 0 10.000961 s2021-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001976 s2019-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002025 s2016-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.002492 s2024-kreis.html
+000 0 10.001374 s2020-kreis.html
+curl: (28) Connection timed out after 10003 milliseconds
+000 0 10.003567 s2023-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002274 s2021-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002321 s2022-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002731 s2017-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000871 s2019-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001022 s2016-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000355 s2023-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000951 s2020-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001413 s2024-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001203 s2021-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000662 s2022-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001262 s2017-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000570 s2019-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000884 s2016-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000302 s2023-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000411 s2024-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001751 s2020-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001141 s2021-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000351 s2022-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000387 s2017-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002152 s2019-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002560 s2016-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001471 s2023-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002475 s2024-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000365 s2020-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002818 s2021-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000935 s2017-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000327 s2022-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000484 s2019-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001048 s2016-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000364 s2023-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000673 s2024-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000726 s2020-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000477 s2022-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001095 s2021-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000754 s2017-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000661 s2019-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000451 s2016-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000506 s2023-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000552 s2024-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000510 s2020-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001053 s2021-kreis.html
+curl: (28) Connection timed out after 10001 millisecconudrsl
+: (28) Connection timed out after 10000 milliseconds
+000 0 10.000829 s2017-kreis.html
+000 0 10.001073 s2022-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002428 s2019-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002095 s2016-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002023 s2023-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002509 s2024-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002223 s2020-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002400 s2017-kreis.html
+ccuurrll::  ((2288))  CCoonnnneeccttiioonn  ttiimmeedd  ouotu ta fatfetre r10 010010 0mi1l lmiilsleicosnedcso
+nds
+000 0 10.001114 s2021-kreis.html
+000 0 10.001108 s2022-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000874 s2019-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000673 s2016-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000394 s2023-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000415 s2024-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000321 s2020-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000970 s2017-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000951 s2022-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000724 s2021-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002559 s2019-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001772 s2016-kreis.html
+ccuurrll::  ((2288))  CCoonnnneeccttiioonn  ttiimmeedd  oouutt  aafftteerr  1100000022  mmiilllliisseeccoonnddss
+
+000 0 10.002222 s2023-kreis.html
+000 0 10.002066 s2024-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001652 s2020-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001315 s2017-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001863 s2022-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001683 s2021-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000902 s2019-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000878 s2016-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000777 s2024-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001039 s2023-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000646 s2020-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001474 s2017-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000611 s2022-kreis.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001371 s2021-kreis.html
+FEHL s2019-kreis.html
+grep: s2019-kreis.html: No such file or directory
+FEHL s2016-kreis.html
+grep: s2016-kreis.html: No such file or directory
+FEHL s2024-kreis.html
+FEHL s2023-kreis.html
+grep: s2024-kreis.html: No such file or directory
+grep: s2023-kreis.html: No such file or directory
+FEHL s2020-kreis.html
+grep: s2020-kreis.html: No such file or directory
+FEHL s2017-kreis.html
+FEHL s2021-kreis.html
+grep: s2017-kreis.html: No such file or directory
+FEHL s2022-kreis.html
+grep: s2022-kreis.html: No such file or directory
+grep: s2021-kreis.html: No such file or directory
+curl: (28) Connection timed out after 10002 milliseconds
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002637 s2020-stadt.html
+000 0 10.002071 s2022-stadt.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001866 s2023-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002545 s2025-bund.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002301 s2021-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002117 s2024-stadt.html
+000 0 10.002582 s2018-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002942 s2025-stadt.html
+curl: (28) Connection timed out after 10004 milliseconds
+000 0 10.004060 s2019-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002535 s2020-stadt.html
+000 0 10.002729 s2022-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002585 s2023-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000307 s2019-stadt.html
+curl: (2c8u) rlC:o n(n2e8ct)i onC otninmeecdt ioount  taifmteedr  o1u0t0 0a1f tmeirl l1i0s0e0c2o nmdisl
+liseconds
+000 0 10.002770 s2024-stadt.html
+000 0 10.001191 s2025-bund.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001103 s2025-stadt.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001253 s2021-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000962 s2018-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002102 s2022-stadt.html
+000 0 10.002310 s2020-stadt.html
+ccuurrll::  ((2288))  CCoonnnneeccttiioonn  ttiimmeedd  oouutt  aafftteerr  1100000021  mmiilllliisseeccoonnddss
+
+000 0 10.001315 s2023-stadt.html
+000 0 10.002253 s2019-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002558 s2024-stadt.html
+ccuurrll::  ((2288))  CCoonnnneeccttiioonn t itmiemde do uotu ta fatfetre r1 01000020 2 mmiilllliisseeccoonnddss
+
+000 0 10.002872 s2025-stadt.html
+000 0 10.002138 s2025-bund.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002069 s2021-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002028 s2018-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002603 s2020-stadt.html
+000 0 10.002698 s2022-stadt.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001850 s2023-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002406 s2019-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002129 s2024-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002198 s2025-bund.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002264 s2025-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002244 s2021-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002010 s2018-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002332 s2020-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002886 s2022-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002258 s2023-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002418 s2019-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002690 s2024-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002734 s2025-bund.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002509 s2025-stadt.html
+curl: (28) Connection timceudr lo:u (t28) Connection timed out after 10002  maifltleirs e1c0o0n0d2s 
+milliseconds
+000 0 10.002348 s2018-kreis.html
+000 0 10.002612 s2021-stadt.html
+ccurl: (2u8r)l :C on(n2e8ct)i on Ctoinmneedc touito na fttiemre d1 0o0u02t  maifltleirs e10002 cmiolnldisse
+conds
+000 0 10.002932 s2022-stadt.html
+000 0 10.002844 s2020-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002743 s2023-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002194 s2019-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002795 s2024-stadt.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001990 s2025-bund.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001942 s2025-stadt.html
+curl: (28) Connection timed out aftecr u1r00l0:2  (mil2l8i)s eCcoonnndesc
+tion timed out after 10001 milliseconds
+000 0 10.002301 s2018-kreis.html
+000 0 10.001407 s2021-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002299 s2020-stadt.html
+000 0 10.002515 s2022-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002695 s2023-stadt.html
+curl: (28) Connection timed out after 10003 milliseconds
+000 0 10.003111 s2019-stadt.html
+ccuurl: (r2l8):  C(on2n8e)c tCioonn nteicmetdi oonu tt iamfetd eoru t1 0a0f0t2e rm i1l0l0i0s2e cmoinldsl
+iseconds
+000 0 10.002574 s2024-stadt.html
+000 0 10.002741 s2025-bund.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002722 s2025-stadt.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002397 s2018-kreis.html
+curl: (28) Connection timed out after 10002 milliseconds
+000 0 10.002300 s2021-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+curl: (28) Connection timed out after 10001 milliscurelc:o n(d2s
+8) Connection timed out after 10001 milliseconds
+000 0 10.000740 s2023-stadt.html
+000 0 10.001167 s2022-stadt.html
+000 0 10.001160 s2020-stadt.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001254 s2019-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000660 s2024-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000631 s2018-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000170 s2025-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000830 s2025-bund.html
+000 0 10.000995 s2021-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000506 s2023-stadt.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.000368 s2020-stadt.html
+000 0 10.001124 s2022-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000777 s2019-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000925 s2024-stadt.html
+curl: (28) Connection timed out afterc 1u0r0l00:  m(il2l8is)e cCoonndnse
+ction timed out after 10000 milliseconds
+000 0 10.000357 s2025-stadt.html
+000 0 10.000294 s2018-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000688 s2025-bund.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000316 s2021-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.000839 s2019-stadt.html
+000 0 10.001330 s2023-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000752 s2022-stadt.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001783 s2020-stadt.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001395 s2024-stadt.html
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.001371 s2018-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000812 s2025-bund.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000539 s2025-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000979 s2021-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000485 s2019-stadt.html
+000 0 10.000643 s2023-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000493 s2022-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000767 s2020-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000984 s2024-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000840 s2018-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000450 s2025-stadt.html
+curl: (28) Connection timed out after 100c00ur lm:i (l2l8i)s ecCoonnndesc
+tion timed out after 10001 milliseconds
+000 0 10.000998 s2025-bund.html
+000 0 10.001040 s2021-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+curl: (28) Connection timed out after 10001 milliseconds
+000 0 10.000534 s2019-stadt.html
+000 0 10.001122 s2023-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000957 s2022-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000679 s2020-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000826 s2018-kreis.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000522 s2024-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000615 s2025-stadt.html
+000 0 10.000600 s2021-stadt.html
+curl: (28) Connection timed out after 10000 milliseconds
+000 0 10.000734 s2025-bund.html
+FEHL s2023-stadt.html
+FEHL s2019-stadt.html
+grep: grep: s2019-stadt.html: No such file or directory
+FEHL s2022-stadt.html
+FEHL s2020-stadt.html
+s2023-stadt.html: No such file or directory
+FEHL s2024-stadt.html
+grep: s2022-stadt.html: No such file or directory
+grep: s2020-stadt.html: No such file or directory
+FEHL s2018-kreis.html
+FEHL s2025-stadt.html
+grep: s2018-kreis.html: No such file or directory
+grep: s2025-stadt.html: No such file or directory
+FEHL s2025-bund.html
+FEHL s2021-stadt.html
+grep: s2024-stadt.html: No such file or directory
+grep: s2021-stadt.html: No such file or directory
+grep: s2025-bund.html: No such file or directory
+gzip: *.csv: No such file or directory
+total 8
+drwxr-xr-x 2 runner runner 4096 Dec 25 23:32 .
+drwxr-xr-x 5 runner runner 4096 Dec 25 23:27 ..
+-rw-r--r-- 1 runner runner    0 Dec 25 23:30 u2016-kreis.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:30 u2017-kreis.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:32 u2018-kreis.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:30 u2019-kreis.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:32 u2019-stadt.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:30 u2020-kreis.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:32 u2020-stadt.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:30 u2021-kreis.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:32 u2021-stadt.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:30 u2022-kreis.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:32 u2022-stadt.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:30 u2023-kreis.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:32 u2023-stadt.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:30 u2024-kreis.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:32 u2024-stadt.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:32 u2025-bund.txt
+-rw-r--r-- 1 runner runner    0 Dec 25 23:32 u2025-stadt.txt
