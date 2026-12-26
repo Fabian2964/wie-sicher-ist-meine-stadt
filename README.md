@@ -28,6 +28,8 @@ Das BKA nimmt keine Verbindungen von GitHub-Servern an (geprüft am 25. Dezember
 2. `npm test && npm run pruefen`
 3. Änderungen als Pull Request. Nach dem Zusammenführen geht die Seite von selbst online.
 
+Claude führt das am 2. und 16. jedes Monats um 7.17 Uhr aus und schlägt neue Daten als Pull Request vor.
+
 Der Server antwortet oft erst nach mehreren Versuchen. Von Hand geladene Dateien liest `node werkzeug/laden.mjs kreise 2026 <Datei> <Adresse> staedte 2026 <Datei> <Adresse>` ein.
 
 GitHub prüft jeden Montag das Alter der Daten. Fehlt bis Ende Juni 2027 der Jahrgang 2026, schlägt der Lauf fehl und die Seite warnt selbst.

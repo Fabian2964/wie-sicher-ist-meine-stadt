@@ -4,9 +4,9 @@ import { dirname, join } from "node:path";
 
 const warte = ms => new Promise(weiter => setTimeout(weiter, ms));
 
-export async function hole(url, { versuche = 4, pause = 2000, ...optionen } = {}) {
+export async function hole(url, { versuche = 4, pause = 2000, hoechstens = Infinity, ...optionen } = {}) {
   for (let nr = 1; ; nr++) {
-    let grund, wartezeit = pause * 2 ** (nr - 1);
+    let grund, wartezeit = Math.min(pause * 2 ** (nr - 1), hoechstens);
     try {
       const antwort = await fetch(url, { signal: AbortSignal.timeout(60_000), ...optionen });
       if (antwort.ok) return antwort;

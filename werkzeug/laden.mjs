@@ -16,7 +16,10 @@ const json = async datei => JSON.parse(await readFile(datei, "utf8"));
 const adressen = await json(pfad("./adressen.json"));
 
 // Der Server des BKA bricht Verbindungen oft ab, deshalb viele Versuche.
-const geduldig = url => hole(url, { versuche: 8, pause: 3000 });
+const geduldig = url => {
+  console.log(`Lade ${url}`);
+  return hole(url, { versuche: 15, pause: 2000, hoechstens: 8000 });
+};
 
 async function ladeTabelle(art, jahr, url, datei = null) {
   const puffer = datei ? await readFile(datei) : Buffer.from(await (await geduldig(url)).arrayBuffer());

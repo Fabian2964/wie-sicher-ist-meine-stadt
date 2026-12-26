@@ -89,3 +89,13 @@ test("bleibt bei langen Namen auf 320 Pixeln im Rahmen", async ({ page }) => {
     await page.goto("about:blank");
   }
 });
+
+test("vergisst nichts, was vor dem Laden der Daten getippt wurde", async ({ page }) => {
+  let weiter;
+  const warte = new Promise(r => { weiter = r; });
+  await page.route("**/daten/kreise.json", async route => { await warte; await route.continue(); });
+  await page.goto("/");
+  await page.getByLabel("Ort, Postleitzahl oder Kreis").fill("60311");
+  weiter();
+  await expect(page.locator("#gebiet")).toHaveText("Frankfurt am Main");
+});

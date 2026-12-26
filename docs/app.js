@@ -293,7 +293,9 @@ try {
     knopf.addEventListener("click", () => { waehle(id); $("ort").value = kreis(id).name; $("ort").focus(); });
     $("beispiele").append(knopf);
   }
+  const getippt = $("ort").value;
   lies();
+  if (!gewaehlt) $("ort").value = getippt;
   addEventListener("hashchange", () => { lies(); zeige(); });
   zeige();
   new ResizeObserver(() => {
@@ -317,6 +319,8 @@ try {
     e.preventDefault();
     markiere((aktiv + (e.key === "ArrowDown" ? 1 : aktiv < 0 ? 0 : -1) + treffer.length) % treffer.length);
   });
+  // Wer schon tippt, während die Daten laden, bekommt seine Treffer jetzt.
+  if (document.activeElement === $("ort") && $("ort").value) schlageVor();
 } catch (fehler) {
   console.error(fehler);
   $("erklaerung").textContent = "Die Daten konnten nicht geladen werden. Bitte laden Sie die Seite neu.";
