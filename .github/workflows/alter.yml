@@ -1,0 +1,20 @@
+name: Alter der Daten prüfen
+# Schlägt fehl und meldet sich damit, wenn die Zahlen zu alt sind oder ein Prüftermin verstrichen ist.
+# Laden kann GitHub nicht: Das BKA nimmt von hier keine Verbindungen an (Stand Dezember 2026), siehe README.
+on:
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  alter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm test
+      - run: npm run pruefen

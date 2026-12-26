@@ -1,0 +1,11 @@
+{
+  "id": "wie-sicher-ist-meine-stadt",
+  "titel": "Wie sicher ist meine Stadt?",
+  "kernfrage": "Wie viele Einbrüche, Diebstähle und Gewalttaten zählt die Polizei an meinem Ort, und ist das viel für einen Ort dieser Art?",
+  "eingabe": "Ort, Postleitzahl oder Kreis",
+  "zusatznutzen": "Vergleich mit zehn ähnlichen Orten statt bundesweiter Rangliste, zehn Jahre Verlauf für zehn Deliktarten auf einen Blick, dazu Anzeigequote und Aufklärung. Ohne Werbung und ohne Verkaufsinteresse.",
+  "freigabe": {
+    "von": "Fabian",
+    "am": "2026-12-25"
+  }
+}

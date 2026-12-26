@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Einbruch, Diebstahl, Gewalt: So viele Fälle zählt die Polizei in Ihrer Stadt oder Ihrem Kreis, im Vergleich mit ähnlichen Orten und seit 2016.">
+<title>Wie sicher ist meine Stadt?</title>
+<link rel="icon" href="symbol.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Wie sicher ist meine Stadt?</h1>
+  <p>Einbruch, Diebstahl, Gewalt: So viele Fälle zählt die Polizei bei Ihnen, verglichen mit ähnlichen Orten.</p>
+</header>
+<p id="warnung" class="karte warnung" role="status" hidden>Diese Daten sind älter als vorgesehen. Bitte nutzen Sie das Ergebnis nur als Anhaltspunkt.</p>
+<form id="form" autocomplete="off" novalidate>
+  <div class="suche">
+    <label for="ort">Ort, Postleitzahl oder Kreis</label>
+    <input id="ort" type="text" role="combobox" aria-expanded="false" aria-controls="treffer" aria-autocomplete="list" enterkeyhint="search" spellcheck="false" placeholder="z. B. 60311 oder Göttingen">
+    <ul id="treffer" role="listbox" aria-label="Vorschläge" hidden></ul>
+    <p id="suche-status" class="hinweis" role="status"></p>
+  </div>
+  <p id="beispiele" class="beispiele"><span>Zum Beispiel</span></p>
+</form>
+<section class="karte haupt" aria-live="polite" aria-labelledby="gebiet">
+  <h2 id="gebiet">Deutschland</h2>
+  <p id="urteil" class="urteil"></p>
+  <p id="bewegung"></p>
+  <p id="erklaerung" class="hinweis"></p>
+</section>
+<div class="spalten">
+<section class="listenteil" aria-labelledby="liste-titel">
+  <div class="karte">
+    <h2 id="liste-titel">Alle Delikte</h2>
+    <p class="hinweis" id="liste-hinweis"></p>
+    <div id="liste"></div>
+  </div>
+</section>
+<div id="detail">
+<section aria-labelledby="delikt">
+  <div class="karte">
+    <h2 id="delikt" tabindex="-1"></h2>
+    <p class="hinweis" id="delikt-text"></p>
+    <p class="zahl"><strong class="gross" id="wert">–</strong> <span>Fälle je 100.000&nbsp;Einwohner im Jahr <span id="jahr"></span></span></p>
+    <p id="faelle"></p>
+    <h3>Verlauf seit 2016</h3>
+    <ul id="kurven" class="kurven"></ul>
+    <div class="diagramm"><svg id="verlauf" aria-hidden="true"></svg><p id="lupe" hidden></p></div>
+    <p id="wandel"></p>
+    <p id="sprung" class="hinweis"></p>
+    <details class="tabelle">
+      <summary>Zahlen als Tabelle</summary>
+      <div class="rollen" tabindex="0" role="region" aria-label="Tabelle zum Verlauf"><table id="tabelle"></table></div>
+    </details>
+  </div>
+</section>
+<section id="aehnlich" aria-labelledby="aehnlich-titel">
+  <div class="karte">
+    <h2 id="aehnlich-titel"></h2>
+    <p class="hinweis" id="aehnlich-text"></p>
+    <ol id="rang" class="balken"></ol>
+  </div>
+</section>
+<section aria-labelledby="dunkel-titel">
+  <div class="karte">
+    <h2 id="dunkel-titel">Was die Zahl nicht zeigt</h2>
+    <p id="dunkel"></p>
+    <p id="geklaert"></p>
+    <p id="tatort"></p>
+    <p><a href="https://www.polizei-beratung.de/opferinformationen/beratungsstellensuche/" rel="noopener">Polizeiliche Beratungsstelle in Ihrer Nähe</a></p>
+  </div>
+</section>
+</div>
+<section class="kartenteil" aria-labelledby="karte-titel">
+  <div class="karte">
+    <h2 id="karte-titel"></h2>
+    <p id="kartenzeile">Tippen Sie auf einen Kreis.</p>
+    <svg id="landkarte" aria-hidden="true"></svg>
+    <ul id="legende" class="legende" aria-label="Legende: Fälle je 100.000 Einwohner"></ul>
+  </div>
+</section>
+</div>
+<details class="methodik">
+  <summary>Methodik, Quellen und Grenzen</summary>
+  <p><strong>Was gezählt wird.</strong> Die Polizeiliche Kriminalstatistik enthält Taten, die der Polizei bekannt wurden und die sie fertig bearbeitet hat, auch versuchte. Steigt die Zahl, kann das an mehr Taten liegen, an mehr Anzeigen oder an mehr Kontrollen.</p>
+  <p><strong>Fälle je 100.000 Einwohner.</strong> Das BKA nennt das Häufigkeitszahl. Sie macht große und kleine Orte vergleichbar, ist aber kein persönliches Risiko. Gezählt wird, wo die Tat geschah. Pendler, Gäste und Reisende zählen bei den Einwohnern nicht mit. Orte mit Flughafen, großem Bahnhof, Messe oder viel Tourismus haben deshalb höhere Werte.</p>
+  <p><strong>Ähnliche Orte.</strong> Städte vergleichen wir mit den zehn Städten, deren Einwohnerzahl am nächsten liegt, Landkreise mit den zehn, die ähnlich dicht besiedelt sind. „Viele Fälle“ heißt: Der Ort hat einen der drei höchsten Werte unter den elf. „Wenige“ heißt: einen der drei niedrigsten. Alles andere ist „mittel“. Ob ein Wert gut oder schlecht ist, sagt das nicht.</p>
+  <p><strong>Verlauf.</strong> Seit 2016 zusammengelegte Kreise rechnen wir auf den heutigen Zuschnitt um. Bis 2023 beruhen die Einwohnerzahlen auf dem Zensus 2011, seit 2024 auf dem Zensus 2022. In einzelnen Orten verändert das die Werte spürbar. Liegt die Fallzahl in einem der beiden Jahre unter 30, nennen wir keine Veränderung in Prozent, weil dann der Zufall zu stark wirkt.</p>
+  <p><strong>Was fehlt.</strong> Städte unter 100.000 Einwohnern, die zu einem Kreis gehören, sind nur mit ihm zusammen zu sehen. Auch größere fehlen, wenn das BKA sie nicht für alle Jahre ausweist. Daten zu Stadtteilen gibt es bundesweit nicht. Betrug und Taten im Internet lassen wir weg, weil Täter oft im Ausland sitzen und der Tatort wenig über den Wohnort sagt. Hanau zählt noch zum Main-Kinzig-Kreis, von dem es seit 2026 getrennt ist.</p>
+  <p><strong>Alle Straftaten</strong> steht hier ohne Verstöße gegen das Aufenthalts-, Asyl- und Freizügigkeitsgesetz. Diese fallen vor allem an Grenzen und Flughäfen an.</p>
+  <ul id="quellen"></ul>
+</details>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

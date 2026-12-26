@@ -1,0 +1,30 @@
+{
+ "stand": "2026-12-25",
+ "pruefenBis": "2027-12-31",
+ "werte": {
+  "anzeigequote": {
+   "wert": {
+    "einbruch": 57,
+    "rad": 60,
+    "auto": 93,
+    "tasche": 50,
+    "sach": 34,
+    "schlag": 29,
+    "raub": 40
+   },
+   "text": {
+    "einbruch": "Bei Wohnungseinbrüchen, auch versuchten,",
+    "rad": "Bei Fahrraddiebstahl",
+    "auto": "Bei Autodiebstahl",
+    "tasche": "Bei Taschendiebstahl",
+    "sach": "Bei Sachbeschädigung",
+    "schlag": "Bei Körperverletzung insgesamt",
+    "raub": "Bei Raub insgesamt"
+   },
+   "einheit": "angezeigte von 100 Fällen, Deutschland, Befragung 2024",
+   "quellen": [
+    "skid"
+   ]
+  }
+ }
+}

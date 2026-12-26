@@ -1,0 +1,107 @@
+[
+ {
+  "id": "pks",
+  "name": "Bundeskriminalamt: Polizeiliche Kriminalstatistik 2025, Fassung 1.1",
+  "url": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/KreisFalltabellen/kreisfalltabellen.html",
+  "rolle": "Hauptdaten",
+  "lizenz": {
+   "name": "Datenlizenz Deutschland, Namensnennung 2.0, Daten verändert",
+   "url": "https://www.govdata.de/dl-de/by-2-0",
+   "status": "frei"
+  },
+  "stand": "2025",
+  "abgerufen": "2026-12-26",
+  "rhythmus": "jährlich im Frühjahr, Berichtigungen möglich",
+  "hoechstalterMonate": 18
+ },
+ {
+  "id": "hinweise",
+  "name": "Bundeskriminalamt: Wichtige Hinweise zur Dateninterpretation 2025",
+  "url": "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/PolizeilicheKriminalstatistik/2025/Interpretation/01_div_Dok/Wichtige-Hinweise-zur-Interpretation.pdf?__blob=publicationFile",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Vervielfältigung mit Quellenangabe gestattet",
+   "url": "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/PolizeilicheKriminalstatistik/2025/Interpretation/01_div_Dok/Wichtige-Hinweise-zur-Interpretation.pdf?__blob=publicationFile",
+   "status": "frei"
+  },
+  "stand": "2026-04",
+  "abgerufen": "2026-12-25",
+  "rhythmus": "jährlich",
+  "hoechstalterMonate": 18
+ },
+ {
+  "id": "skid",
+  "name": "Bundeskriminalamt: Befragung „Sicherheit und Kriminalität in Deutschland“ 2024, Anzeigequoten",
+  "url": "https://skid.bka.de/assets/files/SKiD2024_Ergebnisbericht.pdf",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Einzelne Zahlen als Zitat mit Quellenangabe",
+   "url": "https://www.gesetze-im-internet.de/urhg/__51.html",
+   "status": "frei"
+  },
+  "stand": "2024-06",
+  "abgerufen": "2026-12-25",
+  "rhythmus": "unregelmäßig, bisher 2020 und 2024",
+  "hoechstalterMonate": 60
+ },
+ {
+  "id": "grenzen",
+  "name": "GeoBasis-DE / BKG: Kreisgrenzen, vereinfacht",
+  "url": "https://gdz.bkg.bund.de/index.php/default/open-data.html",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Datenlizenz Deutschland, Namensnennung 2.0, Daten verändert",
+   "url": "https://www.govdata.de/dl-de/by-2-0",
+   "status": "frei"
+  },
+  "stand": "2026-01-01",
+  "abgerufen": "2026-12-23",
+  "rhythmus": "jährlich",
+  "hoechstalterMonate": 36
+ },
+ {
+  "id": "flaechen",
+  "name": "Statistisches Bundesamt: Kreisfreie Städte und Landkreise, Fläche",
+  "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/04-kreise.html",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Datenlizenz Deutschland, Namensnennung 2.0",
+   "url": "https://www.govdata.de/dl-de/by-2-0",
+   "status": "frei"
+  },
+  "stand": "2024-12-31",
+  "abgerufen": "2026-12-25",
+  "rhythmus": "jährlich",
+  "hoechstalterMonate": 48
+ },
+ {
+  "id": "gemeinden",
+  "name": "Statistisches Bundesamt: Gemeindeverzeichnis",
+  "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/_inhalt.html",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Datenlizenz Deutschland, Namensnennung 2.0",
+   "url": "https://www.govdata.de/dl-de/by-2-0",
+   "status": "frei"
+  },
+  "stand": "2025-12-31",
+  "abgerufen": "2026-12-23",
+  "rhythmus": "vierteljährlich",
+  "hoechstalterMonate": 36
+ },
+ {
+  "id": "plz",
+  "name": "OpenStreetMap-Mitwirkende: Postleitzahlgebiete, Zuordnung zu Kreisen über den Zensus 2022",
+  "url": "https://www.openstreetmap.org/copyright",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Open Database License (ODbL)",
+   "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "status": "frei"
+  },
+  "stand": "2026-12-21",
+  "abgerufen": "2026-12-21",
+  "rhythmus": "laufend",
+  "hoechstalterMonate": 36
+ }
+]
