@@ -4,12 +4,12 @@ import { dirname, join } from "node:path";
 
 const warte = ms => new Promise(weiter => setTimeout(weiter, ms));
 
-export async function hole(url, { versuche = 4, pause = 2000, hoechstens = Infinity, ...optionen } = {}) {
+export async function hole(url, { versuche = 4, pause = 2000, hoechstens = Infinity, frist = 60_000, lesen = null, ...optionen } = {}) {
   for (let nr = 1; ; nr++) {
     let grund, wartezeit = Math.min(pause * 2 ** (nr - 1), hoechstens);
     try {
-      const antwort = await fetch(url, { signal: AbortSignal.timeout(60_000), ...optionen });
-      if (antwort.ok) return antwort;
+      const antwort = await fetch(url, { signal: AbortSignal.timeout(frist), ...optionen });
+      if (antwort.ok) return lesen ? await antwort[lesen]() : antwort; // auch das Lesen kann abbrechen
       grund = `HTTP ${antwort.status}`;
       if (antwort.status !== 429 && antwort.status < 500) nr = versuche;
       const sekunden = Number(antwort.headers.get("retry-after"));

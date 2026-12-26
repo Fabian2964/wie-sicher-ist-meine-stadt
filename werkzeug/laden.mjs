@@ -16,13 +16,13 @@ const json = async datei => JSON.parse(await readFile(datei, "utf8"));
 const adressen = await json(pfad("./adressen.json"));
 
 // Der Server des BKA bricht Verbindungen oft ab, deshalb viele Versuche.
-const geduldig = url => {
+const geduldig = (url, lesen, frist) => {
   console.log(`Lade ${url}`);
-  return hole(url, { versuche: 15, pause: 2000, hoechstens: 8000 });
+  return hole(url, { versuche: 15, pause: 2000, hoechstens: 8000, lesen, frist });
 };
 
 async function ladeTabelle(art, jahr, url, datei = null) {
-  const puffer = datei ? await readFile(datei) : Buffer.from(await (await geduldig(url)).arrayBuffer());
+  const puffer = datei ? await readFile(datei) : Buffer.from(await geduldig(url, "arrayBuffer", 90_000));
   const pruefsumme = createHash("sha256").update(puffer).digest("hex");
   const zeilen = puffer.subarray(0, 2).toString() === "PK" ? liesXlsx(puffer) : liesCsv(puffer);
   return { jahr, ...fassung(zeilen, jahr), url, pruefsumme, orte: auszug(zeilen, jahr, art === "staedte") };
@@ -49,7 +49,7 @@ for (let i = 0; i < hand.length; i += 4) await sichere(hand[i], await ladeTabell
 
 // Jüngstes Jahr: von der Startseite der Statistik aus suchen. Beide Tabellen müssen da sein, sonst gilt die alte Fassung weiter.
 if (!hand.length) {
-  const lies = async u => (await geduldig(u)).text();
+  const lies = u => geduldig(u, "text", 25_000);
   const funde = [];
   for (const art of ["kreise", "staedte"]) {
     const { jahr, url } = await folge(adressen.start, lies, art);
